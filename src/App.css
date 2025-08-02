@@ -1,0 +1,74 @@
+.App {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background-size: 500% 400%;
+    overflow-x: hidden;
+    overflow-y: scroll !important;
+    background: linear-gradient(190deg, rgb(114, 111, 172) 0%, rgb(107, 17, 119) 7%, rgb(110, 121, 146) 32%, rgba(0, 0, 0, 1) 57%, rgba(6, 6, 55, 1) 81%, rgb(63, 67, 122) 100%);
+    animation: back_move 1s ease-in infinite;
+}
+
+.App::-webkit-scrollbar {
+    width: 8px;
+}
+
+.App::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.1) !important;
+    backdrop-filter: blur(10px);
+    border-radius: 4px;
+}
+
+.App::-webkit-scrollbar-thumb {
+    background-color: #FFF7D1 !important;
+    border-radius: 4px;
+}
+
+.App::before {
+    background-image: url(/public/assets/background.jpg);
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    mask-size: cover;
+    mask-position: center;
+    mask-repeat: repeat-x;
+    -webkit-mask-image: var(--mask-image);
+    mask-image: var(--mask-image);
+
+}
+
+.App_header {
+    margin-bottom: 4vmin;
+}
+
+.main {
+    margin-bottom: 14vmin;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+@keyframes back_move {
+    0% {
+        background-position: 0 0;
+    }
+
+    25% {
+        background-position: 100% 0;
+    }
+
+    50% {
+        background-position: 100% 100%;
+    }
+
+    75% {
+        background-position: 0 100%;
+    }
+
+    100% {
+        background-position: 0 0;
+    }
+}

@@ -1,0 +1,22 @@
+.comment_form {
+    height: 600px ;
+    background-color: rgba(45, 45, 45, 1) !important;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor:none;
+}
+
+.comment_form::before {
+    content: '';
+    position: absolute;
+    background: radial-gradient(#706482, rgba(111, 43, 148, 0.52) 30%, transparent, transparent, transparent);
+    width: 500px;
+    height: 500px;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: 1s, top 0s, left 0s;
+}
+
+.comment_form:hover::before {
+    opacity: 1;
+}

@@ -1,0 +1,183 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: radial-gradient(circle, #fff 0%, #3161A3 .5%, #00224D 20%, #000 50%);
+    padding: 20px 40px;
+    animation: back_move 20s ease-in infinite;
+    background-size: 200% 200%;
+    width: 100%;
+    position: sticky;
+}
+
+
+.nav_item {
+    text-decoration: none;
+    color: #FFF7D1;
+    cursor: pointer;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+    font-size: 3vmin;
+    font-weight: 600;
+}
+
+.person {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(128, 128, 128, 0.5);
+    padding: 10px;
+    border-radius: 30px;
+    width: 50px;
+    height: 50px;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-size: 3vmin;
+    font-weight: 600;
+    color: #FFF7D1;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(128, 128, 128, 0.5);
+    padding: 10px;
+    border-radius: 30px;
+    position: relative;
+    color: #FFF7D1;
+    width: 300px;
+}
+.search label{
+color: #FFF7D1;
+transition: all 0.6s ease-in-out;
+animation-direction: alternate-reverse;
+}
+.search_input {
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100%;
+    font-size: 1.5vmin;
+    background-color: transparent;
+    font-weight: 600;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-53%, -20%);
+}
+
+.span {
+    font-size: 3vmin;
+    font-weight: 800;
+    color-scheme: light;
+    background-image: linear-gradient(134deg, #7b3291, #F6F6F6, #F6F6F6);
+    background-clip: text;
+    color: transparent;
+}
+
+
+
+.a {
+    filter: drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2));
+    animation: span_move alternate-reverse 4s ease-in-out infinite;
+    animation-delay: 0s;
+}
+
+.m {
+    filter: drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2));
+    animation: span_move alternate-reverse 4s ease-in-out infinite;
+    animation-delay: 1s;
+}
+
+.a2 {
+    filter: drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2));
+    animation: span_move alternate-reverse 4s ease-in-out infinite;
+    animation-delay: 2s;
+}
+
+.n {
+    filter: drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2));
+    animation: span_move alternate-reverse 4s ease-in-out infinite;
+    animation-delay: 3s;
+}
+
+@keyframes span_move {
+    0% {
+        filter: drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2));
+    }
+
+    50% {
+        filter: drop-shadow(0 2px 4px rgba(175, 150, 225, 0.7)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.7)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.7)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.7));
+    }
+
+    100% {
+        filter: drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2));
+    }
+}
+
+@keyframes back_move2 {
+    0% {
+        background-position: 0 0;
+    }
+
+    25% {
+        background-position: 250% 150%;
+    }
+
+    50% {
+        background-position: 200% 120%;
+    }
+
+    55% {
+        background-position: 250% 60%;
+
+    }
+
+    65% {
+        background-position: 100% 0;
+
+    }
+
+    75% {
+        background-position: 50% 0;
+    }
+
+    80% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: 0 0;
+    }
+}
+
+@keyframes back_move {
+    0% {
+        background-position: 0 0;
+    }
+
+    25% {
+        background-position: 100% 0;
+    }
+
+    50% {
+        background-position: 100% 100%;
+    }
+
+    75% {
+        background-position: 0 100%;
+    }
+
+    100% {
+        background-position: 0 0;
+    }
+}

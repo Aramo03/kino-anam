@@ -1,0 +1,170 @@
+.home_container::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    /* background-image: url(/public/assets/background.jpg); */
+    background-size: cover;
+    background-position: center;
+    z-index: -2;
+    mask-size: cover;
+    mask-position: center;
+    -webkit-mask-image: var(--mask-image);
+    mask-image: var(--mask-image);
+}
+
+.slider_title {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.cursors {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgba(123, 122, 128, 0.7);
+    border-radius: 20px;
+    width: 70px;
+    height: 70px;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+}
+
+.cursors img {
+    width: 32px;
+    height: 32px;
+}
+
+.slider_header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main_title {
+    color: #77ff;
+    margin-bottom: 2vmin;
+    font-size: 4vmin;
+    font-weight: 800;
+    filter:
+        drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2));
+    animation: shadowEffect 6s ease-in-out infinite;
+}
+
+.slider_filter {
+    display: flex;
+    gap: 40px;
+    color: #91ff;
+}
+
+.film_container {
+    margin-top: 10vmin;
+    margin-bottom: 10vmin;
+    width: 80vw;
+    height: 60vh;
+    background-color: rgba(90, 8, 76, 0.212);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.film {
+    color: #FFF7D1;
+    border: 2px solid #FFF7D1;
+    background-color: rgba(128, 128, 128, 0.4);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.film p {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    font-size: 3vmin;
+    font-weight: 600;
+    color: red;
+
+}
+
+.film img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.filter_button {
+    max-width: 500px;
+    min-width: 150px;
+    min-height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    box-shadow: inset 0px 0px 25px 1px rgba(123, 122, 128, 0.7),
+        0px 0px 5px 1px rgba(123, 122, 128, 0.7);
+    animation-direction: alternate-reverse;
+    transition: all 1s ease-in-out;
+    text-align: center;
+    overflow: hidden;
+    font-weight: bold;
+    position: relative;
+    cursor: pointer;
+}
+
+.filter_button::before {
+    content: '""';
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    opacity: 0;
+    background: radial-gradient(#706482, rgb(111, 43, 148) 30%, transparent, transparent);
+    transition: 1s, top 0s, left 0s;
+    transform: translate(-50%, -45%);
+    top: 50%;
+    left: 50%;
+}
+
+.filter_button:hover::before {
+    opacity: 1;
+}
+
+.active {
+    box-shadow: inset 0px 0px 25px 4px rgb(255, 255, 255),
+        0px 0px 5px 1px rgb(255, 255, 255);
+    filter: hue-rotate(90deg);
+}
+
+/* 
+.filter_button:hover {
+    box-shadow: inset 0px 0px 25px 4px rgb(255, 255, 255),
+        0px 0px 5px 1px rgb(255, 255, 255);
+} */
+
+@keyframes shadowEffect {
+    0% {
+        filter:
+            drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2));
+    }
+
+    50% {
+        filter:
+            drop-shadow(0 2px 4px rgba(175, 150, 225, 0.35)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.35)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.35)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.35));
+    }
+
+    100% {
+        filter:
+            drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2)) drop-shadow(0 2px 4px rgba(175, 150, 225, 0.2));
+    }
+}

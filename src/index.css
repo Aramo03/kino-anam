@@ -1,0 +1,20 @@
+@import "tailwindcss";
+/* 
+#A5158C 
+#00224D
+#a9a9F0
+#F6F6F6
+#FFF7D1
+
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+}
+
+#root {
+    background-color: black;
+}

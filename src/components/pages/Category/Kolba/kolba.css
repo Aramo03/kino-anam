@@ -1,0 +1,192 @@
+.kolba {
+    position: relative;
+    background: radial-gradient(circle at top, #fff 0%, #cbc9bd .5%, #a8b1bd 20%, #a49e8469 50%);
+    display: flex;
+    background-color: rgba(245, 245, 220, 0.433);
+    height: 60vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 60px;
+    backdrop-filter: blur(20px);
+    box-shadow: inset 0px 0px 25px 1px rgba(0, 0, 0, 0.7),
+        0px 0px 5px 1px rgba(164, 159, 190, 0.7);
+}
+
+.kolba_leaves img {
+    width: 50px;
+    opacity: 0;
+    position: absolute;
+    top: 39%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* z-index: 1111; */
+    z-index: -1;
+}
+
+.kolba_img {
+    width: 400px;
+    filter: drop-shadow(rgb(255, 255, 255) 15px 15px 15px) drop-shadow(rgb(255, 255, 255) 0px 0px 15px) drop-shadow(rgb(255, 255, 255) -15px -15px 15px);
+    /* filter: drop-shadow(rgb(157, 21, 211) 15px 15px 15px) drop-shadow(rgb(180, 69, 69) 0px 0px 15px) drop-shadow(rgb(157, 21, 211) -15px -15px 15px) drop-shadow(rgb(244, 243, 245) 0 0 0); */
+    opacity: 0.8;
+    border-radius: 15px;
+    z-index: 999;
+}
+
+.leaf_animation1 {
+    animation: leaf_fall_1 9s linear infinite;
+    animation-delay: 0s;
+}
+
+.leaf_animation2 {
+    animation: leaf_fall_2 9s linear infinite;
+    animation-delay: 9s;
+}
+
+.leaf_animation3 {
+    animation: leaf_fall_3 9s linear infinite;
+    animation-delay: 18s;
+}
+
+.leaf_animation4 {
+    animation: leaf_fall_4 9s linear infinite;
+    animation-delay: 27s;
+}
+
+/* .leaf_1 {
+    animation: leaf_fall_2 3s linear infinite;
+}
+/* .leaf_2 {
+    animation: leaf_fall_2 3s linear infinite;
+}
+
+.leaf_3 {
+    animation: leaf_fall_3 3s linear infinite;
+}
+
+.leaf_4 {
+    animation: leaf_fall_4 3s linear infinite;
+} */
+
+@keyframes leaf_fall_1 {
+    0% {
+        transform: translate(-50%, -50%);
+    }
+
+    25% {
+        opacity: 0.5;
+        transform: translate(0%) rotate(10deg);
+        z-index: 1111;
+    }
+
+    50% {
+        z-index: 1111;
+        transform: translate(-100%, 115%) rotate(-15deg);
+        filter: drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px) drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px) drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px) drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px)
+    }
+
+    75% {
+        transform: translate(-70%, 197%);
+        opacity: 0.2;
+
+        z-index: 1111;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, 280%);
+    }
+}
+
+@keyframes leaf_fall_2 {
+    0% {
+        transform: translate(-50%, -50%);
+    }
+
+    25% {
+        opacity: 0.5;
+        transform: translate(-100%) rotate(-10deg);
+        z-index: 1111;
+    }
+
+    50% {
+        z-index: 1111;
+        transform: translate(50%, 115%) rotate(15deg);
+
+        filter: drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px) drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px) drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px) drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px)
+    }
+
+    75% {
+        transform: translate(-70%, 197%);
+        opacity: 0.2;
+        z-index: 1111;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, 280%);
+    }
+}
+
+@keyframes leaf_fall_3 {
+    0% {
+        transform: translate(-50%, -50%);
+    }
+
+    25% {
+        opacity: 0.5;
+        transform: translate(0%) rotate(10deg);
+        z-index: 1111;
+    }
+
+    50% {
+        transform: translate(-100%, 115%) rotate(-15deg);
+        filter: drop-shadow(rgba(255, 25,
+                    5, 1) 0px 0px 1px) drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px) drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px) drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px);
+        z-index: 1111;
+    }
+
+    75% {
+        transform: translate(-70%, 197%);
+        opacity: 0.2;
+
+        z-index: 1111;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, 280%);
+    }
+}
+
+@keyframes leaf_fall_4 {
+    0% {
+        transform: translate(-50%, -50%);
+    }
+
+    25% {
+        opacity: 0.5;
+        transform: translate(-100%) rotate(-10deg);
+        z-index: 1111;
+    }
+
+    50% {
+        z-index: 1111;
+        transform: translate(50%, 115%) rotate(15deg);
+
+        filter: drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px) drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px) drop-shadow(rgba(255, 25, 5, 1) 0px 0px 1px) drop-shadow(rgb(255, 255, 255) 0px 0px 5px)
+    }
+
+    75% {
+        transform: translate(-70%, 197%);
+        opacity: 0.2;
+
+        z-index: 1111;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, 280%);
+    }
+}
